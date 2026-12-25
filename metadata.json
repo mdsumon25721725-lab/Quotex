@@ -1,0 +1,6 @@
+{
+  "name": "QChart Live",
+  "description": "Real-time live market candlestick chart and technical analysis terminal with demo binary options simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
